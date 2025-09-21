@@ -21,6 +21,10 @@ LEGEND:
 │   CAPTURE     │  [CORE]  ★ V2.02
 └───────┬───────┘
         │
+(OPT) Scheduled SDR Recording [PLAN]
+(OPT) Frequency per Satellite [PLAN]
+(OPT) Save as .wav for Decode [PLAN]
+(OPT) Recordings List UI [PLAN]
 (OPT) Signal Quality Metrics [PLAN]
 (OPT) Live SSTV Preview [PLAN]
 (OPT) Webhook / Notification [PLAN]
@@ -30,6 +34,7 @@ LEGEND:
 │    DECODE     │  [CORE]  ★ V2.02
 └───────┬───────┘
         │
+(OPT) Live SSTV Decode if Detected [PLAN]
 (OPT) Export Tools [PLAN]
 (OPT) "Best Of" Auto-Selection [PLAN]
         │
@@ -40,4 +45,4 @@ LEGEND:
         │
 (OPT) Past Passes Table [PLAN]
 
-</code></pre>
+</pre>
