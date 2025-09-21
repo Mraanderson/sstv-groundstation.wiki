@@ -1,4 +1,4 @@
-<code>
+<pre><code>
 SSTV GROUNDSTATION PROJECT ROADMAP
 ==================================
 
@@ -38,4 +38,4 @@ LEGEND:
 └───────┬───────┘
         │
 (OPT) Past Passes Table [PLAN]
-</code>
+</code></pre>
