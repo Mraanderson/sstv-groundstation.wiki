@@ -1,0 +1,41 @@
+<pre><code>
+
+SSTV GROUNDSTATION – NEXT-PHASE BUILD CHECKLIST
+===============================================
+
+LEGEND:
+[CORE]   = Essential pipeline stage
+(OPT)    = Optional / nice-to-have
+[PLAN]   = Planned (not yet implemented)
+★ NEW    = New in V2.02
+✅ Pass  = Tested and working
+❌ Fail  = Tested and not working
+⏳ Dev   = In development
+—        = Not started
+
+PREDICT [CORE] V2.01
+--------------------
+(OPT) Multi-Satellite Support [PLAN]   — 
+(OPT) Pass Quality Metrics [PLAN]      — 
+
+CAPTURE [CORE] ★ V2.02
+----------------------
+(OPT) Scheduled SDR Recording [PLAN]   — 
+(OPT) Frequency per Satellite [PLAN]   — 
+(OPT) Save as .wav for Decode [PLAN]   — 
+(OPT) Recordings List UI [PLAN]        — 
+(OPT) Signal Quality Metrics [PLAN]    — 
+(OPT) Live SSTV Preview [PLAN]         — 
+(OPT) Webhook / Notification [PLAN]    — 
+
+DECODE [CORE] ★ V2.02
+---------------------
+(OPT) Live SSTV Decode if Detected [PLAN] — 
+(OPT) Export Tools [PLAN]                 — 
+(OPT) "Best Of" Auto-Selection [PLAN]     — 
+
+STORE [CORE] FUTURE
+-------------------
+(OPT) Past Passes Table [PLAN]            — 
+
+</pre>
