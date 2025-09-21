@@ -11,9 +11,9 @@ LEGEND:
 
 PREDICT [CORE] V2.01 (Regression Only)
 ---------------------------------------
-[ ] Confirm ISS pass predictions still accurate for next 24h
-[ ] Confirm max elevation calculation correct
-[ ] Confirm TLE update still works and age displays correctly
+[Pass] Confirm ISS pass predictions still accurate for next 24h
+[Pass] Confirm max elevation calculation correct
+[Pass] Confirm TLE update still works and age displays correctly
 
 CAPTURE [CORE] V2.02
 --------------------
