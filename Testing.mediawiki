@@ -11,41 +11,41 @@ LEGEND:
 
 PREDICT [CORE] V2.01 (Regression Only)
 ---------------------------------------
-[Pass] Confirm ISS pass predictions still accurate for next 24h
-[Pass] Confirm max elevation calculation correct
-[Pass] Confirm TLE update still works and age displays correctly
+✅ Confirm ISS pass predictions still accurate for next 24h
+✅ Confirm max elevation calculation correct
+✅ Confirm TLE update still works and age displays correctly
 
 CAPTURE [CORE] V2.02
 --------------------
-[ ] Scheduled SDR Recording triggers at correct AOS time
-[ ] Recording stops at correct LOS time
-[ ] Frequency set correctly per satellite
-[ ] WAV file saved in correct format (48kHz mono) and location
-[ ] File naming convention correct (YYYYMMDD_HHMM_satellite.wav)
-[ ] Recordings List UI displays all recordings with metadata
-[ ] Download link works for each recording
-[ ] Signal Quality Metrics calculated and logged
-[ ] Live SSTV Preview displays during active pass (if enabled)
-[ ] Webhook/Notification triggers at pass start (if enabled)
+— Scheduled SDR Recording triggers at correct AOS time
+— Recording stops at correct LOS time
+— Frequency set correctly per satellite
+— WAV file saved in correct format (48kHz mono) and location
+— File naming convention correct (YYYYMMDD_HHMM_satellite.wav)
+— Recordings List UI displays all recordings with metadata
+— Download link works for each recording
+— Signal Quality Metrics calculated and logged
+— Live SSTV Preview displays during active pass (if enabled)
+— Webhook/Notification triggers at pass start (if enabled)
 
 DECODE [CORE] V2.02
 -------------------
-[ ] Post-pass SSTV decode runs automatically on saved WAV
-[ ] Decoded image saved with correct metadata
-[ ] Live SSTV decode works if signal detected during pass
-[ ] Export Tools function correctly (if implemented)
-[ ] "Best Of" auto-selection works (if implemented)
+— Post-pass SSTV decode runs automatically on saved WAV
+— Decoded image saved with correct metadata
+— Live SSTV decode works if signal detected during pass
+— Export Tools function correctly (if implemented)
+— "Best Of" auto-selection works (if implemented)
 
 STORE [CORE] FUTURE (Regression Only)
 --------------------------------------
-[ ] Past Passes Table still displays correctly (if present)
-[ ] No broken links from recordings or decoded images
+— Past Passes Table still displays correctly (if present)
+— No broken links from recordings or decoded images
 
 REGRESSION CHECKS
 -----------------
-[ ] No 500 errors on /passes/ with valid TLE and location
-[ ] No AttributeError on max elevation calc
-[ ] No table overflow in UI
-[ ] No broken UI elements after adding new features
+— No 500 errors on /passes/ with valid TLE and location
+— No AttributeError on max elevation calc
+— No table overflow in UI
+— No broken UI elements after adding new features
 
 </pre>
