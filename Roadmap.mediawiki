@@ -1,0 +1,41 @@
+<code>
+SSTV GROUNDSTATION PROJECT ROADMAP
+==================================
+
+LEGEND:
+[CORE]   = Essential pipeline stage
+(OPT)    = Optional / nice-to-have
+[PLAN]   = Planned (not yet implemented)
+★ NEW    = New in V2.02
+
+┌───────────────┐
+│   PREDICT     │  [CORE]  V2.01
+└───────┬───────┘
+        │
+(OPT) Multi-Satellite Support [PLAN]
+(OPT) Pass Quality Metrics [PLAN]
+        │
+        ▼
+┌───────────────┐
+│   CAPTURE     │  [CORE]  ★ V2.02
+└───────┬───────┘
+        │
+(OPT) Signal Quality Metrics [PLAN]
+(OPT) Live SSTV Preview [PLAN]
+(OPT) Webhook / Notification [PLAN]
+        │
+        ▼
+┌───────────────┐
+│    DECODE     │  [CORE]  ★ V2.02
+└───────┬───────┘
+        │
+(OPT) Export Tools [PLAN]
+(OPT) "Best Of" Auto-Selection [PLAN]
+        │
+        ▼
+┌───────────────┐
+│     STORE     │  [CORE]  FUTURE
+└───────┬───────┘
+        │
+(OPT) Past Passes Table [PLAN]
+</code>
