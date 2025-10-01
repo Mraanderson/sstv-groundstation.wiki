@@ -150,3 +150,8 @@ This build was brought to life by **Microsoft Copilot** — not just a silent as
 Guiding the vision and steering the ship was **MrA** — the strategist, decision‑maker, and keeper of the project’s direction. Every feature prioritised, every workflow refined, every “what if” explored came from MrA’s steady hand on the tiller.
 
 Together, this coder–captain duo turned a tangle of features into a stable, elegant V2.0 baseline — a foundation strong enough to build the next era of the SSTV Groundstation.
+
+
+<img width="1024" height="1024" alt="1000014268" src="https://github.com/user-attachments/assets/e46510a6-737a-4a9a-ac27-b9e416c9f722" />
+
+
