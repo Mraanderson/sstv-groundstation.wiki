@@ -1,132 +1,26 @@
-# 📡 SSTV Groundstation Launcher
-
-This Bash script simplifies setup, updates, backups, and running the [sstv-groundstation](https://github.com/Mraanderson/sstv-groundstation) project. It supports interactive menus and command-line flags for quick access.
-
----
-
-## 🚀 Features
-
-- Install or reclone any branch from GitHub
-- Switch branches interactively
-- Pull latest updates
-- Backup and restore `images` and `recordings`
-- Run the Flask server locally
-- Python virtual environment setup
-
----
-
-## 📁 Directory Structure
-
-```text
-~/sstv-groundstation     # Main application directory
-~/sstv-files             # Backup folder for images and recordings
-```
-
----
-
-## 🧪 Requirements
-
-- Bash shell
-- Python 3
-- Git
-- Flask (installed via `requirements.txt`)
-
----
-
-## 🧰 Usage
-
-### Run the launcher interactively
-
-```bash
-./launcher.sh
-```
-
-### Command-line options
-
-```bash
--r            Run the Flask server
--u            Pull latest updates
--b            Switch branch
---backup      Backup images and recordings
---restore     Restore from backup
---reclone     Reclone and choose branch
--p <port>     Set custom port (default: 5000)
--e <env>      Set Flask environment (default: development)
--h, --help    Show help
-```
-
----
-
-## 🧭 Menu Overview
+The launcher provides a comprehensive set of tools for managing the application.
 
 ### Main Menu
 
-```text
-1) Install main branch
-2) Advanced install (choose branch)
-3) Exit
-```
+1.  **Run web app**: Starts the Flask web server, making the groundstation dashboard accessible in your web browser. It also ensures all Python dependencies are installed first.
+2.  **Pull latest**: Updates the application to the latest version from GitHub using a detached helper script to prevent file-locking issues.
+3.  **Switch branch**: Allows you to switch between different versions (branches) of the application.
+4.  **Backup**: Copies your received images and audio recordings to a separate backup directory (`~/sstv-files`).
+5.  **Restore**: Restores your backed-up images and recordings from the backup directory.
+6.  **Remove repo**: Deletes the entire `~/sstv-groundstation` application directory. **Use with caution!**
+7.  **Install essentials**: Installs required system-level software like `git`, `python3`, `sox`, and `rtl-sdr`.
+8.  **Run at boot**: Opens the "Boot & Service Options" sub-menu for managing background services.
+0.  **Exit**: Closes the launcher.
 
-### Admin Menu
+### Boot & Service Options Menu
 
-```text
-1) Pull latest
-2) Switch branch
-3) Backup (images + recordings)
-4) Restore (from backup)
-5) Clear & Reclone (choose branch)
-6) Back
-```
+This sub-menu (accessed via option `8` from the main menu) allows you to manage services that run automatically.
 
----
-
-## 🗂️ Backup & Restore
-
-### Backup
-
-```bash
-./launcher.sh --backup
-```
-
-Copies `images` and `recordings` to `~/sstv-files`.
-
-### Restore
-
-```bash
-./launcher.sh --restore
-```
-
-Restores from `~/sstv-files` into the app directory.
-
----
-
-## 🧪 Virtual Environment Setup
-
-Automatically handled by the launcher:
-
-```bash
-python3 -m venv venv
-source venv/bin/activate
-pip install -r requirements.txt
-```
-
----
-
-## 🟢 Status Check
-
-Displays install status and current branch:
-
-```bash
-Installed: yes | Branch: main
-```
-
----
-
-## 📌 Notes
-
-- All operations are color-coded for clarity.
-- Uses `set -euo pipefail` for robust error handling.
-- Interactive branch selection via `select`.
-- Automatically backs up old installs before recloning.
+1.  **Enable web app service**: Creates a `systemd` service to automatically start the main web application on system boot.
+2.  **Disable web app service**: Disables and removes the web application's `systemd` service.
+3.  **Update code & restart web app**: A shortcut that stops the service, pulls the latest code, and restarts the service.
+4.  **Enable TLE updater (12hr)**: Creates a `systemd` timer to automatically download fresh satellite TLE data every 12 hours, ensuring tracking accuracy.
+5.  **Disable TLE updater**: Disables and removes the automated TLE updater service.
+9.  **Back**: Returns to the Main Menu.
 
 ---
