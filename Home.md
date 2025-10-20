@@ -9,7 +9,7 @@
 ## Overview
 This version represents a clean, working baseline of the SSTV Groundstation web app before starting TLE fixes.  
 It includes:
-- Fully functional **Config**, **Gallery**, **Settings**, and **Passes** pages (Passes loads but TLE logic not yet working).
+- Fully functional **Config**, **Gallery**, **Settings**, and **Passes** pages (Passes loads but TLE logic not yet working but system d service is in testing in the decode branch).
 - Unified configuration storage via a single `user_config.json` file.
 - Import/Export of configuration working reliably.
 - Conditional redirect to Config page if no settings are detected.
@@ -80,57 +80,6 @@ Or to reset `main` to this snapshot:
 - Keep `main` clean — merge only when TLE is stable.
 
 ---
-
-## Architecture Overview
-
-                ┌───────────────────────────────┐
-                │        Flask App Init          │
-                │  (app/__init__.py)             │
-                │--------------------------------│
-                │ - Imports CONFIG_FILE from     │
-                │   app/config_paths.py          │
-                │ - load_user_config()           │
-                │ - save_user_config()           │
-                │ - Registers blueprints:        │
-                │   /config, /gallery, /passes,  │
-                │   /settings                    │
-                │ - Jinja filter: datetimeformat │
-                │ - Home route:                  │
-                │   → /config if unset           │
-                │   → /gallery if set            │
-                └───────────────────────────────┘
-                              │
-                              ▼
-        ┌────────────────────────────────────────────────┐
-        │ Shared Config Path                              │
-        │ (app/config_paths.py)                           │
-        │------------------------------------------------│
-        │ CONFIG_FILE = /home/andy/sstv-groundstation/    │
-        │               user_config.json                  │
-        └────────────────────────────────────────────────┘
-                              │
-          ┌───────────────────┼───────────────────┐
-          ▼                   ▼                   ▼
-┌────────────────┐  ┌─────────────────────┐  ┌─────────────────────┐
-│ Config Feature │  │ Gallery Feature     │  │ Settings Feature    │
-│ (Blueprint)    │  │ (Blueprint)         │  │ (Blueprint)         │
-│----------------│  │---------------------│  │---------------------│
-│ /config        │  │ /gallery             │  │ /settings           │
-│ - Map click    │  │ - List images        │  │ - Theme set         │
-│ - Save lat/lon │  │ - Download/Delete    │  │ - Import JSON       │
-│ - Auto timezone│  │ - AJAX refresh via   │  │ - Export JSON       │
-│ - Writes to    │  │   /gallery/partial   │  │ - Uses CONFIG_FILE  │
-│   CONFIG_FILE  │  │ - Uses IMAGE_DIR     │  │                     │
-└────────────────┘  └─────────────────────┘  └─────────────────────┘
-          │
-          ▼
-┌───────────────────────────────┐
-│ Passes Feature (Blueprint)    │
-│ /passes                       │
-│ - Displays pass predictions   │
-│ - TLE update (currently not   │
-│   functional in V2.0)         │
-└───────────────────────────────┘
 
 Data Flow Summary
 -----------------
