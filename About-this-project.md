@@ -41,4 +41,4 @@ This wiki page documents **both** the technical build and the meta‑experiment:
 
 ---
 
-📌 **Next wiki page planned:** *AI Break/Fix Cycles* — exploring how specificity and focus in requests shape Copilot’s output, and how the project adapts when AI‑suggested changes cause errors that must be diagnosed and fixed.
+📌 **Next wiki page planned:** *https://github.com/Mraanderson/sstv-groundstation/wiki/Break-and-fix-cycles* — exploring how specificity and focus in requests shape Copilot’s output, and how the project adapts when AI‑suggested changes cause errors that must be diagnosed and fixed.
